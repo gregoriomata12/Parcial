@@ -95,3 +95,5 @@ margin-right: 720px;
   position: relative;
   top: 56px;
 }
+.texto-largo { max-width: 960px; margin: 0 auto 32px; }
+.texto-largo p + p { margin-top: 1rem; }
