@@ -1,78 +1,39 @@
 @media (max-width: 800px) {
+|
+  body { background-attachment: scroll; }
+  main { padding: 16px; }
 
- body { background-attachment: scroll;}
+  header { flex-wrap: wrap; justify-content: center; gap: 8px; padding: 10px; }
+  header img { width: 70px; height: auto; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 6px 14px; }
+  nav a { font-size: 1rem; }
 
-    header {
-        flex-wrap: wrap;
-        justify-content: center !important;
-        gap: 8px;
-        padding: 10px !important;
-    }
-    header img{
-        width: 80px !important;
-        height: auto !important;
-        margin: 0 !important;
-    }
-    nav{
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 6px 14px;
-    }
-    nav a {font-size: 1rem;}
-    
-    body > :not(header) {
-        padding: 12px 16px !important;
-    }
-    body > :not(header),
-    body > :not(header) * {
-        position: static !important;
-        top: auto !important;
-        left: auto  !important;
-        float: none !important;
-    }
-    body > :not(header) h1,
-    body > :not(header) h2,
-    body > :not(header) p,
-    body > :not(header) div {
-        margin-left: 0 !important;
-        margin-right: 0 !important;
-        max-width: 100% !important;
-        height: auto !important;
-        text-align: left !important;
-    }
-    body > :not(header) h1{
-        display: block !important;
-        font-size: 1.6rem ;
-        padding: 0 !important; 
-        margin-top: 18px !important;
-        margin-bottom: 10px !important;
-    }
-    body > :not(header) h2 {
-        font-size: 1.25rem;
-        margin-top: 16px !important;
-        margin-bottom: 8px !important;
-    }
-    body > :not(header) p {
-        font-size: 1rem !important;
-        line-height: 1.6;
-        margin-top: 0 !important;
-        margin-bottom: 12px !important;
-    }
-    body > :not(header) p br { display: none;}
+  main h1, .titulo-seccion { font-size: 1.6rem; }
+  main h2, .texto-bloque h2, .telenovela h2 { font-size: 1.3rem; }
+  .video-card h2 { font-size: 1.1rem; }
+  figcaption { font-size: 1rem; }
+  main p { font-size: 1rem; line-height: 1.6; }
+  main h1 br { display: none; }
 
-    body > :not(header) img {
-        display: block;
-        width: 100% !important;
-        max-width: 420px !important;
-        height: auto !important;
-        margin: 12px auto !important;
-    }
-    body > :not(header) iframe {
-        display: block;
-        width: 100% !important;
-        max-width: 100% !important;
-        height: auto !important;
-        aspect-ratio: 16 / 9;
-        margin: 12px 0 !important;
-    }
+  .bloque, .bloque.invertida { flex-direction: column; gap: 16px; }
+  .bloque > * { flex: none; width: 100%; }
+
+  .galeria-videos { gap: 16px; }
+  .galeria-videos .video-card { flex-basis: 100%; }
+
+  .fotos { gap: 12px; }
+
+  .telenovela .cols { flex-direction: column; gap: 0; }
+  .telenovela .cols > p { flex: none; }
+
+  
+  .forma1 { flex-direction: column; gap: 24px; margin-top: 20px; }
+  .forma1 > * { flex: none; width: 100%; }
+
+  
+  .ocultar-movil { display: none; }
+
+ 
+  .footer { padding: 20px 16px; }
+  .menu-icon { font-size: 16px; margin: 6px; }
 }
