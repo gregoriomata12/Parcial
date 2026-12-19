@@ -33,7 +33,12 @@
   
   .ocultar-movil { display: none; }
 
- 
+  .video { width: 100%; aspect-ratio: 16 / 9; min-height: 200px; position: static; }
+  .video iframe { display: block; width: 100%; height: 100%; border: 0; }
+  .bloque > .video { flex: none; width: 100%; }
+
+  
+  
   .footer { padding: 20px 16px; }
   .menu-icon { font-size: 16px; margin: 6px; }
 }
